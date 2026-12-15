@@ -105,3 +105,65 @@ ul {
 .ext-link:hover {
  text-decoration: underline;
 }
+form {
+ margin-top: 15px;
+}
+label {
+ display: block;
+ font-weight: bold;
+ margin-top: 14px;
+ margin-bottom: 6px;
+ color: #1e293b;
+}
+input[type="text"],
+input[type="email"],
+input[type="tel"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+select,
+textarea {
+ width: 100%;
+ padding: 10px 12px;
+ border: 1px solid #cbd5e1;
+ border-radius: 5px;
+ font-family: Arial, sans-serif;
+ font-size: 15px;
+ box-sizing: border-box;
+}
+input:focus,
+select:focus,
+textarea:focus {
+ outline: none;
+ border-color: #3b82f6;
+ box-shadow: 0 0 4px rgba(59, 130, 246, 0.4);
+}
+.btn-submit,
+.btn-reset {
+ margin-top: 18px;
+ padding: 10px 20px;
+ border: none;
+ border-radius: 5px;
+ font-size: 15px;
+ font-weight: bold;
+ cursor: pointer;
+}
+.btn-submit {
+ background-color: #2563eb;
+ color: #ffffff;
+ margin-right: 8px;
+}
+.btn-submit:hover {
+ background-color: #1d4ed8;
+}
+.btn-reset {
+ background-color: #64748b;
+ color: #ffffff;
+}
+.btn-reset:hover {
+ background-color: #475569;
+}
+

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact-Student Profile</title>
+</head>
+<meta charset="UTF-8">
+<title>Contact-Student Profile</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+ <header>
+ <h1>My Official Website</h1>
+ <nav>
+    <a href="index.html">Home</a>
+    <a href="education.html">Education</a>
+    <a href="contact.html" class="active">Contact</a>
+ </nav>
+ </header>  
+ <section>
+    <h2>Contact Me</h2>
+    <p>Please fill in the form below to send a message or inquiry</p>
+    <form action="#" method="post">
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter you full name" required>
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" placeholder="example@email.com" required>
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="012-3456789">
+        <label for="purpose">Purpose of Contact:</label>
+      <select id="purpose" name="purpose">
+ <option value="general">General Inquiry</option>
+ <option value="project">Project Collaboration</option>
+ <option value="internship">Internship / Job Opportunity</option>
+ </select> 
+
+   <label for="message">Message:</label>
+   <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+   <button type="submit" class="btn-submit">Send Message</button>
+   <button type="reset" class="btn-reset">Clear Form</button>
+ </form>
+ </section>
+ <section class="card">
+    <h2>Direct Contact Information</h2>
+    <ul>
+        <li><strong>Location:</strong> Arau, Perlis</li>
+        <li><strong>Student Email:</strong> 18dit26f1169@student.edu.my</li>
+        <li><strong>GitHub:</strong> <a href="https://github.com/qasdienahumaira" target="_blank">github.com/qasdienahumaira</a></li>
+    </ul>
+</section>
+     <footer>
+        <p>&copy; 2026 Student Name. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
