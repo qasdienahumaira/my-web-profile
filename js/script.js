@@ -5,6 +5,7 @@ const resetBtn = document.querySelector(".btn-reset");
 const messageInput = document.getElementById("message");
 const charCount = document.getElementById("charCount");
 
+
 if (messageInput && charCount) {
   messageInput.addEventListener("input", function () {
     const currentLength = messageInput.value.length;
@@ -13,7 +14,7 @@ if (messageInput && charCount) {
 }
 
 contactForm.addEventListener("submit", function (event) {
-
+  // Prevent the browser from reloading or showing HTTP 405
   event.preventDefault();
 
   const fullname = document.getElementById("fullname").value.trim();
@@ -24,7 +25,7 @@ contactForm.addEventListener("submit", function (event) {
   const purposeText = purposeSelect.options[purposeSelect.selectedIndex].text;
   const message = messageInput.value.trim();
 
-
+ 
   messageBox.className = "";
 
   if (fullname === "" || email === "" || message === "") {
@@ -32,7 +33,6 @@ contactForm.addEventListener("submit", function (event) {
     messageBox.className = "msg-error";
     return;
   }
-
 
   if (!email.includes("@") || !email.includes(".")) {
     messageBox.textContent = "Please enter a valid email address (e.g., name@email.com).";
@@ -50,6 +50,7 @@ contactForm.addEventListener("submit", function (event) {
       return;
     }
   }
+
 
   if (message.length < 10) {
     messageBox.textContent = "Your message must be at least 10 characters long.";
