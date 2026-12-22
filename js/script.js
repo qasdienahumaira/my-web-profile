@@ -25,8 +25,9 @@ contactForm.addEventListener("submit", function (event) {
   const purposeText = purposeSelect.options[purposeSelect.selectedIndex].text;
   const message = messageInput.value.trim();
 
- 
+
   messageBox.className = "";
+
 
   if (fullname === "" || email === "" || message === "") {
     messageBox.textContent = "Please fill in your full name, email, and message.";
@@ -34,6 +35,7 @@ contactForm.addEventListener("submit", function (event) {
     return;
   }
 
+  
   if (!email.includes("@") || !email.includes(".")) {
     messageBox.textContent = "Please enter a valid email address (e.g., name@email.com).";
     messageBox.className = "msg-error";
@@ -51,12 +53,13 @@ contactForm.addEventListener("submit", function (event) {
     }
   }
 
-
+  
   if (message.length < 10) {
     messageBox.textContent = "Your message must be at least 10 characters long.";
     messageBox.className = "msg-error";
     return;
   }
+
 
   messageBox.textContent = `Thank you, ${fullname}! Your "${purposeText}" message has been received.`;
   messageBox.className = "msg-success";
@@ -65,6 +68,7 @@ contactForm.addEventListener("submit", function (event) {
     charCount.textContent = "0 / 300 characters";
   }
 });
+
 
 resetBtn.addEventListener("click", function () {
   messageBox.textContent = "";
